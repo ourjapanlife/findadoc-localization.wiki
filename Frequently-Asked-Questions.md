@@ -12,6 +12,10 @@ Localization files help website software know which text to put in the page. Whe
 Read more here: https://en.wikipedia.org/wiki/JSON
 
 
+### Why do we use JSON?
+
+It's because the data is structured in such a way so that a computer can understand it quickly. We are trying to add documentation and support  to make it easier for you to contribute.
+
 
 ## How are they named?
 
@@ -20,9 +24,36 @@ Inside the `locales` directory, you may see files with strange names like `ja.js
 
 # How can I edit the localization files?
 
-1. You can edit them directly in GitHub using the process described in the README
-2. You can use a text editor of your choice, such as [Atom](https://atom.io/). Please do not use Rich Text editors like Notepad or Word. 
+1. You can edit them directly in GitHub using the process described in the [README](https://github.com/ourjapanlife/findadoc-localization#readme)
+2. You can use a text editor of your choice, such as [Atom](https://atom.io/). Please do not use Rich Text editors like Notepad or Word. 🙅🏻 
+3. (Optional) You could try using a tool like [BabelEdit](https://www.codeandweb.com/babeledit), though there is a learning curve for this tool and we're less experienced with it..
 
 ## How should I create a new file?
 
-TODO
+1. Look up the **locale code** for the language you want to add [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). It should be two or three characters. For example, the code for English is `en` and the code for Japanese is `ja`.
+2. Visit https://github.com/ourjapanlife/findadoc-localization
+3. Click "Add New File" and "Create File"
+
+
+4. In the Filename input, add `locales/[locale code].json` replacing `[locale code]` with the code found in Step 1.
+5. Copy the contents of [en.json](https://github.com/ourjapanlife/findadoc-localization/blob/main/locales/en.json) to the text area.
+6. Add the translations following the process in the [README](https://github.com/ourjapanlife/findadoc-localization#readme).
+
+7. Save your changes by scrolling down to "Commit new file" and selecting "Create a new branch for this commit and start a pull request." Enter a short description of the changes.
+8. Enter more extended details of the changes on the "Open a Pull Request" page
+
+9. Work with the reviewers to resolve any issues and get your translation merged in!
+
+10. The developers will need to make some small edits to incorporate the new file into the website.
+
+
+# What if I want to report a problem or make a suggestion with localization?
+
+Please fill out a new issue here: https://github.com/ourjapanlife/findadoc-localization/issues/new/choose
+
+If you have a suggestion related to the Findadoc website, outside of localization, please file it here: https://github.com/ourjapanlife/findadoc-frontend/issues/new/choose
+
+
+# I am not technical and having challenges
+
+Please reach out to us in the Slack Channel. We understand that the tooling is a work in progress and may be confusing, and feedback is welcome. We appreciate all our volunteers and want to make this process smoother.
