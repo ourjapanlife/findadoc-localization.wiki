@@ -61,4 +61,4 @@ If you have a suggestion related to the Findadoc website, outside of localizatio
 
 # I am not technical and having challenges
 
-Please reach out to us in the Slack Channel. We understand that the tooling is a work in progress and may be confusing, and feedback is welcome. We appreciate all our volunteers and want to make this process smoother.
+Please reach out to us in the [Slack Group](https://join.slack.com/t/find-a-doc/shared_invite/zt-s4744a6o-MGaGHzLN5wB9aXeha3vdsQ) #localization channel. We understand that the tooling is a work in progress and may be confusing, and feedback is welcome. We appreciate all our volunteers and want to make this process as easy as possible. Suggestions and improvements to the wiki are welcome!
